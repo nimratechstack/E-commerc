@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer and tech</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <header>
+       
+
+        <nav class="navbar navbar-expand-lg top-navbar">
+            <div class="container-fluid">
+                <a class="navbar-brand navbar-brand-custom" href="#">
+                    <i class="fa-solid fa-box-open"></i> Brand
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#topNavbarCollapse" aria-controls="topNavbarCollapse" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="topNavbarCollapse">
+                    <div class="input-group ms-auto me-3 search-input-group" style="max-width: 500px;">
+                        <input type="text" class="form-control" placeholder="Search" aria-label="Search">
+                        <select class="form-select" aria-label="All category">
+                            <option selected>All category</option>
+                            <option value="1">Category 1</option>
+                            <option value="2">Category 2</option>
+                        </select>
+                        <button class="btn btn-primary" type="button">Search</button>
+                    </div>
+                    <ul class="navbar-nav mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#"><i class="fas fa-user"></i>
+                                <br>
+                                Profile</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#"><i class="fas fa-comment-dots"></i>
+                                <br>
+                                Message</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#"><i class="fas fa-clipboard-list"></i>
+                                <br>
+                                Orders</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#"><i class="fas fa-shopping-cart"></i>
+                                <br>
+                                My cart</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <nav class="navbar navbar-expand-lg main-navbar">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="allCategoryDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                <i class="fas fa-bars me-2"></i>All category
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="allCategoryDropdown">
+                                <li><a class="dropdown-item" href="#">Category 1</a></li>
+                                <li><a class="dropdown-item" href="#">Category 2</a></li>
+                                <li><a class="dropdown-item" href="#">Category 3</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#"><b>Hot offers</b></a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#"><b>Gift boxes</b></a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#"><b>Project</b>s</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#"><b>Menu item</b></a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="helpDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                               <b> Help</b>
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="helpDropdown">
+                                <li><a class="dropdown-item" href="#">FAQ</a></li>
+                                <li><a class="dropdown-item" href="#">Support</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item dropdown">
+
+                            <button class="btn btn-link nav-link dropdown-toggle" id="languageCurrencyDropdown"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                English, USD
+                            </button>
+
+
+                            <ul class="dropdown-menu" aria-labelledby="languageCurrencyDropdown">
+                                <li><a class="dropdown-item" href="#">Español, EUR</a></li>
+                                <li><a class="dropdown-item" href="#">Français, GBP</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                              <button class="nav-link dropdown-toggle d-flex align-items-center gap-2" id="shipToDropdown"
+                                role="button" data-bs-toggle="dropdown" aria-expanded="false">
+
+                                <span>Ship to</span>
+                                <img src="assets/image/Flags/Australia.png" alt="" height="20" width="20">
+                            </button>
+                            <ul class="dropdown-menu" aria-labelledby="shipToDropdown">
+                                <li><a class="dropdown-item" href="#">USA <img src="https://flagcdn.com/w20/us.png"
+                                            alt="USA Flag" class="ms-2" style="height: 15px;"></a></li>
+                                <li><a class="dropdown-item" href="#">France <img src="https://flagcdn.com/w20/fr.png"
+                                            alt="France Flag" class="ms-2" style="height: 15px;"></a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- other section -->
+     <div class="container-fluid py-4 plp-container">
+    <nav aria-label="breadcrumb" class="mb-3">
+        <ol class="breadcrumb custom-breadcrumb">
+            <li class="breadcrumb-item"><a href="#">Home</a></li>
+            <li class="breadcrumb-item"><a href="#">Clothing</a></li>
+            <li class="breadcrumb-item"><a href="#">Men's wear</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Summer clothing</li>
+        </ol>
+    </nav>
+
+    <div class="row">
+        
+        <div class="col-lg-3">
+            <div class="sidebar-filters">
+
+                <div class="filter-section mb-4">
+                    <h6 class="fw-bold section-title">Category</h6>
+                    <ul class="list-unstyled filter-list">
+                        <li><a href="#" class="text-muted">Mobile accessory</a></li>
+                        <li><a href="#" class="text-muted">Electronics</a></li>
+                        <li><a href="#" class="text-muted">Smartphones</a></li>
+                        <li><a href="#" class="text-muted">Modern tech</a></li>
+                    </ul>
+                    <a href="#" class="see-all-link">See all</a>
+                </div>
+                
+                <div class="filter-section mb-4">
+                    <h6 class="fw-bold section-title">Brands</h6>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" value="" id="brandSamsung" checked>
+                        <label class="form-check-label text-muted" for="brandSamsung">Samsung</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" value="" id="brandApple" checked>
+                        <label class="form-check-label text-muted" for="brandApple">Apple</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" value="" id="brandHuawei">
+                        <label class="form-check-label text-muted" for="brandHuawei">Huawei</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" value="" id="brandPocco" checked>
+                        <label class="form-check-label text-muted" for="brandPocco">Pocco</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" value="" id="brandLenovo">
+                        <label class="form-check-label text-muted" for="brandLenovo">Lenovo</label>
+                    </div>
+                    <a href="#" class="see-all-link mt-2">See all</a>
+                </div>
+
+                <div class="filter-section mb-4">
+                    <h6 class="fw-bold section-title">Features</h6>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" value="" id="featureMetallic" checked>
+                        <label class="form-check-label text-muted" for="featureMetallic">Metallic</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" value="" id="featurePlastic">
+                        <label class="form-check-label text-muted" for="featurePlastic">Plastic cover</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" value="" id="feature8GB">
+                        <label class="form-check-label text-muted" for="feature8GB">8GB Ram</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" value="" id="featureSuper">
+                        <label class="form-check-label text-muted" for="featureSuper">Super power</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" value="" id="featureLarge">
+                        <label class="form-check-label text-muted" for="featureLarge">Large Memory</label>
+                    </div>
+                    <a href="#" class="see-all-link mt-2">See all</a>
+                </div>
+                
+                <div class="filter-section mb-2">
+                    <h6 class="section-title">Price range</h6>
+                    <i class="bi bi-chevron-down text-muted"></i>
+                </div>
+                <div class="filter-section mb-2">
+                    <h6 class="section-title">Condition</h6>
+                    <i class="bi bi-chevron-down text-muted"></i>
+                </div>
+                <div class="filter-section mb-2">
+                    <h6 class="section-title">Ratings</h6>
+                    <i class="bi bi-chevron-down text-muted"></i>
+                </div>
+                <div class="filter-section mb-2">
+                    <h6 class="section-title">Manufacturer</h6>
+                    <i class="bi bi-chevron-down text-muted"></i>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="col-lg-9">
+            
+            <div class="results-bar d-flex justify-content-between align-items-center mb-3">
+                <p class="mb-0 text-muted">
+                    12,911 items in <span class="text-dark fw-bold">Mobile accessory</span>
+                </p>
+                <div class="d-flex align-items-center">
+                    <div class="form-check me-3">
+                        <input class="form-check-input" type="checkbox" value="" id="verifiedOnly">
+                        <label class="form-check-label text-muted" for="verifiedOnly">Verified only</label>
+                    </div>
+                    <select class="form-select form-select-sm me-3 custom-sort">
+                        <option selected>Featured</option>
+                        <option>Price: Low to High</option>
+                        <option>Price: High to Low</option>
+                        <option>Newest</option>
+                    </select>
+                    <div class="view-toggles">
+                        <button class="btn btn-sm btn-light active"><i class="bi bi-grid-fill"></i></button>
+                        <button class="btn btn-sm btn-light"><i class="bi bi-list-task"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="active-filters-tags mb-4">
+                <span class="badge custom-badge rounded-pill me-2">Samsung <button type="button" class="btn-close btn-close-white" aria-label="Close"></button></span>
+                <span class="badge custom-badge rounded-pill me-2">Apple <button type="button" class="btn-close btn-close-white" aria-label="Close"></button></span>
+                <span class="badge custom-badge rounded-pill me-2">Poco <button type="button" class="btn-close btn-close-white" aria-label="Close"></button></span>
+                <span class="badge custom-badge rounded-pill me-2">Metallic <button type="button" class="btn-close btn-close-white" aria-label="Close"></button></span>
+                <span class="badge custom-badge rounded-pill me-2"><i class="bi bi-star-fill text-warning me-1"></i> 4 star <button type="button" class="btn-close btn-close-white" aria-label="Close"></button></span>
+                <span class="badge custom-badge rounded-pill me-2"><i class="bi bi-star-fill text-warning me-1"></i> 3 star <button type="button" class="btn-close btn-close-white" aria-label="Close"></button></span>
+                <a href="#" class="clear-all-link">Clear all filter</a>
+            </div>
+
+            <div class="row row-cols-1 row-cols-md-3 g-4 product-grid">
+                
+                <div class="col">
+                    <div class="card product-card h-100">
+                        <div class="card-img-container">
+                            <img src="assets/image/tech/1.png" class="card-img-top p-3" alt="Product Name">
+                            <button class="btn btn-sm wishlist-btn"><i class="bi bi-heart"></i></button>
+                        </div>
+                        <div class="card-body">
+                            <div class="price-section d-flex align-items-baseline mb-1">
+                                <span class="current-price fw-bold me-2">$99.50</span>
+                                <del class="old-price text-muted">$1128.00</del>
+                            </div>
+                            <div class="rating-section d-flex align-items-center mb-2">
+                                <!-- <span class="rating-score me-2">7.5</span> -->
+                                <div class="rating-stars text-warning">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                    <i class="bi bi-star"></i>
+                                </div>
+                                   <span class="review-count text-muted ms-2">7.5</span>
+                                <div class="rating mb-2">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">☆</span>
+                                </div>
+                             
+                            </div>
+                            <p class="product-description card-text text-muted">
+                                GoPro HERO6 4K Action
+                                <br>
+                                 Camera - Black
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col"><div class="card product-card h-100"><div class="card-img-container"><img src="assets/image/tech/4.png" class="card-img-top p-3" alt="Product Name"><button class="btn btn-sm wishlist-btn"><i class="bi bi-heart"></i></button></div><div class="card-body"><div class="price-section d-flex align-items-baseline mb-1"><span class="current-price fw-bold me-2">$99.50</span><del class="old-price text-muted">$1128.00</del></div><div class="rating-section d-flex align-items-center mb-2"><<div class="rating-stars text-warning"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i><i class="bi bi-star"></i></div>
+                <span class="review-count text-muted ms-2">5.9</span>
+              <div class="rating mb-2">
+    <span class="star">★</span>
+    <span class="star">★</span>
+    <span class="star">★</span>
+    <span class="star">★</span>
+    <span class="star">☆</span>
+</div></div><p class="product-description card-text text-muted">GoPro HERO6 4K Action <br>
+                     Camera - Black</p></div></div></div>
+                <div class="col"><div class="card product-card h-100"><div class="card-img-container"><img src="assets/image/tech/3.png" class="card-img-top p-3" alt="Product Name"><button class="btn btn-sm wishlist-btn"><i class="bi bi-heart"></i></button></div><div class="card-body"><div class="price-section d-flex align-items-baseline mb-1"><span class="current-price fw-bold me-2">$99.50</span><del class="old-price text-muted">$1128.00</del></div><div class="rating-section d-flex align-items-center mb-2"><div class="rating-stars text-warning"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i><i class="bi bi-star"></i></div>
+                <span class="review-count text-muted ms-2">7.5</span>
+                <div class="rating mb-2">
+    <span class="star">★</span>
+    <span class="star">★</span>
+    <span class="star">★</span>
+    <span class="star">★</span>
+    <span class="star">☆</span>
+</div>
+</div><p class="product-description card-text text-muted">GoPro HERO6 4K Action <br>Camera - Black</p></div></div></div>
+                <div class="col"><div class="card product-card h-100"><div class="card-img-container"><img src="assets/image/tech/2.jpg" class="card-img-top p-3" alt="Product Name"><button class="btn btn-sm wishlist-btn"><i class="bi bi-heart"></i></button></div><div class="card-body"><div class="price-section d-flex align-items-baseline mb-1"><span class="current-price fw-bold me-2">$99.50</span><del class="old-price text-muted">$1128.00</del></div><div class="rating-section d-flex align-items-center mb-2"><div class="rating-stars text-warning"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i><i class="bi bi-star"></i></div><span class="review-count text-muted ms-2">7.5</span>
+            <div class="rating mb-2">
+    <span class="star">★</span>
+    <span class="star">★</span>
+    <span class="star">★</span>
+    <span class="star">★</span>
+    <span class="star">☆</span>
+</div>
+</div><p class="product-description card-text text-muted">GoPro HERO6 4K Action <br>Camera - Black</p></div></div></div>
+                <div class="col"><div class="card product-card h-100"><div class="card-img-container"><img src="assets/image/tech/6.png" class="card-img-top p-3" alt="Product Name"><button class="btn btn-sm wishlist-btn"><i class="bi bi-heart"></i></button></div><div class="card-body"><div class="price-section d-flex align-items-baseline mb-1"><span class="current-price fw-bold me-2">$99.50</span><del class="old-price text-muted">$1128.00</del></div><div class="rating-section d-flex align-items-center mb-2"><div class="rating-stars text-warning"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i><i class="bi bi-star"></i></div><span class="review-count text-muted ms-2">7.5</span>
+              <div class="rating mb-2">
+    <span class="star">★</span>
+    <span class="star">★</span>
+    <span class="star">★</span>
+    <span class="star">★</span>
+    <span class="star">☆</span>
+</div>
+</div><p class="product-description card-text text-muted">GoPro HERO6 4K Action <br>Camera - Black</p></div></div></div>
+              <div class="col"><div class="card product-card h-100"><div class="card-img-container"><img src="assets/image/tech/4.png" class="card-img-top p-3" alt="Product Name"><button class="btn btn-sm wishlist-btn"><i class="bi bi-heart"></i></button></div><div class="card-body"><div class="price-section d-flex align-items-baseline mb-1"><span class="current-price fw-bold me-2">$99.50</span><del class="old-price text-muted">$1128.00</del></div><div class="rating-section d-flex align-items-center mb-2"><div class="rating-stars text-warning"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i><i class="bi bi-star"></i></div><span class="review-count text-muted ms-2">7.5</span>
+              <div class="rating mb-2">
+    <span class="star">★</span>
+    <span class="star">★</span>
+    <span class="star">★</span>
+    <span class="star">★</span>
+    <span class="star">☆</span>
+</div>
+</div><p class="product-description card-text text-muted">GoPro HERO6 4K Action <br>
+                
+                 Camera - Black</p></div></div></div>
+               <div class="col"><div class="card product-card h-100"><div class="card-img-container"><img src="assets/image/tech/7.png" class="card-img-top p-3" alt="Product Name"><button class="btn btn-sm wishlist-btn"><i class="bi bi-heart"></i></button></div><div class="card-body"><div class="price-section d-flex align-items-baseline mb-1"><span class="current-price fw-bold me-2">$99.50</span><del class="old-price text-muted">$1128.00</del></div><div class="rating-section d-flex align-items-center mb-2"><div class="rating-stars text-warning"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i><i class="bi bi-star"></i></div><span class="review-count text-muted ms-2">5.9</span>
+              <div class="rating mb-2">
+    <span class="star">★</span>
+    <span class="star">★</span>
+    <span class="star">★</span>
+    <span class="star">★</span>
+    <span class="star">☆</span>
+</div>
+</div><p class="product-description card-text text-muted">GoPro HERO6 4K Action  <br>Camera - Black</p></div></div></div>
+                <div class="col"><div class="card product-card h-100"><div class="card-img-container"><img src="assets/image/tech/8.png" class="card-img-top p-3" alt="Product Name"><button class="btn btn-sm wishlist-btn"><i class="bi bi-heart"></i></button></div><div class="card-body"><div class="price-section d-flex align-items-baseline mb-1"><span class="current-price fw-bold me-2">$99.50</span><del class="old-price text-muted">$1128.00</del></div><div class="rating-section d-flex align-items-center mb-2"><div class="rating-stars text-warning"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i><i class="bi bi-star"></i></div><span class="review-count text-muted ms-2">7.5</span>
+              <div class="rating mb-2">
+    <span class="star">★</span>
+    <span class="star">★</span>
+    <span class="star">★</span>
+    <span class="star">★</span>
+    <span class="star">☆</span>
+</div>
+</div><p class="product-description card-text text-muted">GoPro HERO6 4K Action  <br>Camera - Black</p></div></div></div>
+                <div class="col"><div class="card product-card h-100"><div class="card-img-container"><img src="assets/image/tech/1.png" class="card-img-top p-3" alt="Product Name"><button class="btn btn-sm wishlist-btn"><i class="bi bi-heart"></i></button></div><div class="card-body"><div class="price-section d-flex align-items-baseline mb-1"><span class="current-price fw-bold me-2">$99.50</span><del class="old-price text-muted">$1128.00</del></div><div class="rating-section d-flex align-items-center mb-2"><div class="rating-stars text-warning"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i><i class="bi bi-star"></i></div><span class="review-count text-muted ms-2">7.5</span>
+              <div class="rating mb-2">
+    <span class="star">★</span>
+    <span class="star">★</span>
+    <span class="star">★</span>
+    <span class="star">★</span>
+    <span class="star">☆</span>
+</div>
+</div><p class="product-description card-text text-muted">GoPro HERO6 4K Action <br> Camera - Black</p></div></div></div>
+               
+                         
+                         
+            </div>
+
+            </div>
+    </div>
+</div>
+<!-- show pages section -->
+ <div class="container py-5 d-flex justify-content-end">
+    
+    <div class="pagination-controls d-flex align-items-center">
+
+        <div class="dropdown me-3">
+            <button class="btn btn-light dropdown-toggle custom-dropdown" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Show 10
+            </button>
+            <ul class="dropdown-menu" aria-labelledby="resultsPerPageDropdown">
+                <li><a class="dropdown-item" href="#">Show 5</a></li>
+                <li><a class="dropdown-item active" href="#">Show 10</a></li>
+                <li><a class="dropdown-item" href="#">Show 25</a></li>
+                <li><a class="dropdown-item" href="#">Show 50</a></li>
+            </ul>
+        </div>
+
+        <nav aria-label="Page navigation example">
+            <ul class="pagination mb-0 custom-pagination">
+                
+                <li class="page-item disabled">
+                    <a class="page-link" href="#" aria-label="Previous">
+                        <span aria-hidden="true">&lt;</span>
+                    </a>
+                </li>
+                
+                <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                
+                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                
+                <li class="page-item"><a class="page-link" href="#">3</a></li>
+                
+                <li class="page-item">
+                    <a class="page-link" href="#" aria-label="Next">
+                        <span aria-hidden="true">&gt;</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+    </div>
+</div>
+<!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h3 class="mb-2">
+                        Subscribe on our newsletter
+                    </h3>
+                    <p class="text-muted mb-4">
+                        Get daily news on upcoming offers from many suppliers all over the world
+                    </p>
+                </div>
+            </div>
+            
+            <div class="row justify-content-center">
+                <div class="col-md-6 col-lg-4">
+                    <form id="newsletterForm" class="d-flex shadow-sm">
+                        <div class="input-group">
+                            <span class="input-group-text custom-input-group-text" id="email-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-envelope" viewBox="0 0 16 16">
+                                    <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.758 2.855L15 11.139zm-.004 7.217-7.796-4.796L7 9.079l-.192-.116L1 11.583V12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1zM1 11.139l4.758-2.855L1 12.383z"/>
+                                </svg>
+                            </span>
+                            <input type="email" class="form-control custom-form-control border-0" id="emailInput" placeholder="Email" aria-label="Email" aria-describedby="email-icon" required>
+                        </div>
+                        
+                        <button class="btn btn-primary custom-subscribe-btn" type="submit">
+                            Subscribe
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer Alibaba -->
+        <footer class="custom-footer py-5">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-md-4 mb-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="brand-bag me-2">
+                            <i class="fas fa-shopping-bag fa-lg text-white"></i>
+                        </div>
+                        <h4 class="mb-0 brand-text">Brand</h4>
+                    </div>
+                    <p class="text-muted small-text mb-3">
+                        Best information about the company gies here but now lorem ipsum is
+                    </p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon-circle me-2"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon-circle me-2"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon-circle me-2"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon-circle me-2"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-2 mb-4">
+                    <h6 class="mb-3 fw-bold text-dark">About</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-muted text-decoration-none small-text">About Us</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Find store</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Categories</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Blogs</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-md-2 mb-4">
+                    <h6 class="mb-3 fw-bold text-dark">Partnership</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-muted text-decoration-none small-text">About Us</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Find store</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Categories</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Blogs</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-md-2 mb-4">
+                    <h6 class="mb-3 fw-bold text-dark">Information</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Help Center</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Money Refund</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Shipping</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Contact us</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-md-2 mb-4">
+                    <h6 class="mb-3 fw-bold text-dark">For users</h6>
+                    <ul class="list-unstyled mb-4">
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Login</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Register</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Settings</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">My Orders</a></li>
+                    </ul>
+
+                   <div class="get-app">
+    <h6 class="mb-3 fw-bold text-dark">Get app</h6>
+
+    <!-- App Store Button -->
+    <a href="#" class="store-btn d-flex align-items-center mb-2">
+        <img src="assets/image/book/apple-3383931_1280.webp" class="store-icon" alt="App Store Icon">
+        <div class="store-text">
+            <small>Download on the</small><br>
+            <span>App Store</span>
+        </div>
+    </a>
+
+    <!-- Google Play Button -->
+    <a href="#" class="store-btn d-flex align-items-center">
+        <img src="assets/image/book/play.jpg" class="store-icon" alt="Google Play Icon">
+        <div class="store-text">
+            <small>GET IT ON</small><br>
+            <span>Google Play</span>
+        </div>
+    </a>
+</div>
+
+                </div>
+
+            </div>
+        </div>
+
+        <div class="copyright-bar mt-5 py-3">
+            <div class="container d-flex justify-content-between align-items-center">
+                <p class="mb-0 text-muted small-text">© 2023 Ecommerce.</p>
+                <div class="dropdown">
+                    <a class="text-dark text-decoration-none dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        <img src="assets/image/Flags/US@2x.png" alt=""> English
+                    </a>
+
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Spanish</a></li>
+                        <li><a class="dropdown-item" href="#">French</a></li>
+                        <li><a class="dropdown-item" href="#">German</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <a href="index.html" class="btn btn-secondary">Back to Home</a>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,1393 @@
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    background-color: #f7f8fa;
+}
+
+/* --- Top Navbar Styling --- */
+.navbar-brand-custom {
+    display: flex;
+    align-items: center;
+    color: #007bff;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.navbar-brand-custom i {
+    margin-right: 8px;
+    font-size: 1.8rem;
+}
+
+.top-navbar {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e0e0e0;
+    padding: 15px 0;
+}
+
+/* Search Bar Styling */
+.top-navbar .search-input-group {
+    border: 2px solid #0d6efd;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.top-navbar .search-input-group .form-control {
+    border: none;
+    box-shadow: none;
+}
+
+.top-navbar .search-input-group .form-select {
+    border: none;
+    border-left: 1px solid #e0e0e0;
+    background-color: #fff;
+    max-width: 150px;
+    box-shadow: none;
+}
+
+.top-navbar .search-input-group .btn {
+    border-radius: 0;
+    background-color: #0d6efd;
+    color: white;
+    font-weight: 500;
+    padding: 0 25px;
+}
+
+/* Top Nav Icons */
+.top-navbar .nav-link {
+    color: #8b96a5;
+    text-align: center;
+    font-size: 12px;
+    padding: 0 10px;
+}
+
+.top-navbar .nav-link i {
+    display: block;
+    font-size: 1.2rem;
+    margin-bottom: 2px;
+    color: #8b96a5;
+}
+
+/* --- Secondary Navbar --- */
+.main-navbar {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e0e0e0;
+    padding: 0;
+}
+
+.main-navbar .nav-link {
+    color: #343a40;
+    font-weight: 500;
+    padding: 12px 16px;
+    font-size: 15px;
+}
+
+.main-navbar .nav-link:hover {
+    color: #0d6efd;
+}
+
+/* --- Layout & Hero Section --- */
+.hero-section {
+    padding-top: 20px;
+    padding-bottom: 40px;
+}
+.hero-section .card {
+    /* Ensure the card has a background and some slight lift */
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    overflow: hidden; /* Important for clean borders */
+}
+
+/* 1. Sidebar Menu */
+.category-sidebar {
+    background-color: #ffffff;
+    border-radius: 6px;
+    height: 100%;
+}
+
+.category-sidebar .list-group-item {
+    border: none;
+    padding: 10px 15px;
+    color: #505050;
+    transition: 0.2s;
+    border-radius: 5px;
+}
+
+.category-sidebar .list-group-item:hover {
+    background-color: #e5f1ff; /* Light blue hover background */
+    color: #0d6efd; /* Blue text */
+    font-weight: 600;
+}
+
+.category-sidebar .list-group-item a {
+    display: block;
+    width: 100%;
+}
+
+/* 2. MAIN BANNER FIX (The Important Part) */
+#main-banner {
+    background-image: url('../assets/image/tech/bannere.png'); /* put your image path here */
+    background-size: cover;      /* image fully covers the section */
+    background-position: center; /* centers the image */
+    background-repeat: no-repeat; /* prevents repetition */
+    border-radius: 10px;         /* optional */
+    padding: 50px 30px;          /* space for text */
+}
+/* Custom CSS for the Deals Section */
+
+/* Main container styling to match the image's overall border */
+.deals-container {
+    border: 1px solid #dee2e6;
+    border-radius: 0.25rem; 
+}
+
+/* Custom column width for the 5 product cards (20% each) on large screens */
+@media (min-width: 992px) { 
+    .col-lg-2-4 {
+        flex: 0 0 auto;
+        width: 20%;
+    }
+}
+
+/* Timer Unit Styling (Dark gray background) */
+.timer-unit {
+    background-color: #5a6268; 
+    color: white;
+    text-align: center;
+    padding: 0.1rem 0.2rem;
+    border-radius: 0.25rem;
+}
+
+.timer-value {
+    font-size: 1.2rem;
+    font-weight: bold;
+    line-height: 1; 
+}
+
+.timer-label {
+    font-size: 0.65rem; 
+    text-transform: uppercase;
+    line-height: 1; 
+}
+
+/* Product Card Styling */
+.product-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 1.5rem !important;
+    padding-bottom: 1.5rem !important;
+}
+
+.product-img-box {
+    width: 100%;
+    height: 80px; /* increase height if needed */
+    display: flex;
+    justify-content: flex-end;    /* image goes to RIGHT */
+    align-items: center;          /* vertically center */
+    overflow: hidden;
+}
+
+.product-img-box img {
+    max-width: 100px;   /* fixed width so it stays right */
+    height: auto;
+    object-fit: contain;
+}
+
+/* Discount Badge Styling (Light pink background, dark red text) */
+.discount-badge {
+    background-color: #f8d7da; 
+    color: #842029; 
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.25rem;
+    font-size: 0.8rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    display: inline-block;
+}
+
+/* Ensure the border-end class is applied correctly in HTML for dividers */
+.product-card.border-end {
+    border-right: 1px solid #dee2e6 !important;
+}
+
+/* Remove default Bootstrap padding on the main product columns */
+.deals-container .product-grid {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+/* Deals and catagory section */
+/* Custom CSS for the Category Showcase Section */
+
+/* Global Wrapper Styles */
+/* Outer Wrapper */
+.category-box {
+    max-height:320px;
+    overflow: hidden;
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    overflow: hidden;
+    display: flex;
+}
+
+/* LEFT PANEL */
+.left-panel {
+    background-color: #d9e9f3;
+    display: flex;
+    align-items: stretch;
+    padding: 0;
+}
+
+.left-content {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.left-img {
+    width: 100%;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+/* RIGHT GRID */
+.right-grid {
+    border-left: 1px solid #dee2e6;
+}
+
+.product-item {
+    border-right: 1px solid #eaeaea;
+    border-bottom: 1px solid #eaeaea;
+    padding: 15px;
+    height: 180px;               /* FIXED HEIGHT */
+    display: flex;               /* MAKE VERTICAL LAYOUT */
+    flex-direction: column;
+    justify-content: space-between; 
+}
+
+.product-item h5 {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.product-item p {
+    font-size: 14px;
+    color: #6c757d;
+    margin-top: 5px;
+}
+
+/* PRODUCT IMAGE FIXED RIGHT-BOTTOM */
+.product-img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    display: block;
+    margin-left: auto;        /* moves image to right */
+}
+/* Section Inquiry page */
+/* Custom CSS for the Section-inquiry image replication */
+
+.inquiry-section {
+    display: block; /* remove flex on section */
+    padding: 30px 20px; /* reduce padding */
+    height: auto; /* let height fit content */
+    background-image: url('assets/image/tech/Group 982.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    overflow: hidden;
+}
+.inquiry-section .row {
+    align-items: flex-start; /* override Bootstrap vertical alignment */
+}
+
+.left-content {
+    margin-bottom: 20px; /* spacing if needed */
+}
+
+.inquiry-card {
+    margin-top: 0; /* remove extra top space */
+}
+.inquiry-section h2,
+.inquiry-section h3 {
+    font-size: 24px;
+    font-weight: 600;
+}
+.inquiry-section p,
+.inquiry-section label {
+    font-size: 14px;
+}
+
+.inquiry-section input,
+.inquiry-section textarea {
+    font-size: 14px;
+    padding: 8px 12px;
+}
+/* Blue Overlay */
+.inquiry-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    /* Use a semi-transparent blue overlay */
+    background-color: rgba(30, 144, 255, 0.85); /* Adjust color and transparency as needed */
+    /* Add a subtle gradient effect if desired (optional) */
+    background-image: linear-gradient(to bottom right, rgba(0, 123, 255, 0.9), rgba(60, 179, 113, 0.7));
+    z-index: 1; /* Place overlay above background image */
+}
+
+/* Push content above the overlay */
+.container-fluid, .row {
+    z-index: 2; 
+    position: relative; /* Ensure the content is above the overlay */
+}
+
+/* Card Styling */
+.inquiry-card {
+    /* Set a fixed or max-width for the form card */
+    max-width: 450px; 
+    width: 100%;
+    /* Ensure the card background is white and opaque */
+    background-color: #fff;
+    border-radius: 0.5rem;
+}
+
+/* Left Content Text Styling */
+.left-content {
+    /* Push content to the top on smaller screens, center on large */
+    align-self: center;
+}
+
+/* Ensure form controls match the style (large, perhaps less border) */
+.form-control-lg, .form-select-lg {
+    border-radius: 0.3rem;
+}
+
+/* Adjust button to match the bright blue in the image */
+.btn-primary {
+    background-color: #007bff; /* Standard Bootstrap blue, adjust if needed */
+    border-color: #007bff;
+    font-weight: 600;
+}
+
+/* Section recommended */
+/* Custom CSS for Recommended Items Grid */
+
+.recommended-items-section {
+    background-color: #f8f9fa; /* Light background color for the section */
+}
+
+.product-card {
+    /* Set a light border color */
+    border: 1px solid #dee2e6;
+    /* Ensure the card background is white */
+    background-color: #fff;
+    /* Remove default rounded corners for a sharper look like in the image */
+    border-radius: 0;
+}
+
+.product-image-container {
+    /* Ensure the image container has a fixed aspect ratio or height */
+    min-height: 180px; /* Adjust this to control the image area size */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden; /* Crop images if necessary */
+}
+
+.product-card img {
+    /* Ensure image fills the space but respects padding */
+    width: auto;
+    max-height: 100%;
+    object-fit: contain; /* Prevents stretching and ensures the whole image is visible */
+    padding: 1rem; /* Adjust padding if necessary */
+}
+
+.product-card .price {
+    color: #333; /* Dark color for price */
+    font-size: 1.1rem;
+}
+
+.product-card .description {
+    color: #6c757d; /* Muted color for description */
+    font-size: 0.9rem;
+    line-height: 1.2;
+    /* Limit the height of the description block to prevent misalignment */
+    min-height: 2.2rem; 
+    display: -webkit-box;
+    -webkit-line-clamp: 2; /* Limit to 2 lines */
+    -webkit-box-orient: vertical;  
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+/* services section */
+/* Note: The colors and images are approximations based on the provided image */
+
+.extra-services {
+    /* Ensures the section has a minimum height to display content properly */
+    min-height: auto; 
+    padding:20px 0;
+    background-color: #fff; /* Sets the black background as seen in the image */
+}
+
+/* Base style for the service card container */
+.service-card {
+    position: relative;
+    height: 250px; /* Example height, adjust as needed */
+    width: 100%;
+    overflow: hidden;
+    border-radius: 5px;
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out;
+}
+
+/* Hover effect for a slight lift/scale */
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Card specific background images (Placeholder URLs) */
+#card-1 {
+    /* Image of warehouse/boxes */
+    background-image: url('../assets/image/section services/image 108.png');
+}
+
+#card-2 {
+    /* Image of color palette */
+    background-image: url('../assets/image/section services/image\ 104.png');
+}
+
+#card-3 {
+    /* Image of airplane over containers */
+    background-image: url('../assets/image/section services/image\ 106.png');
+}
+
+#card-4 {
+    /* Image of worker in warehouse */
+    background-image: url('../assets/image/section services/image\ 107.png');
+}
+
+/* Content area for the title and icon */
+.service-content {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    /* Semi-transparent white background for the text area */
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 15px 20px;
+    min-height: 100px; /* Gives the text area a consistent height */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.service-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #000;
+    margin-bottom: 0;
+}
+
+/* Style for the circular icon background */
+.icon-circle {
+    position: absolute;
+    top: -30px; /* Moves the circle half-way into the image area */
+    right: 20px; 
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: #c0ddfd; /* Light blue color from the image */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.icon-circle i {
+    color:#000; /* Icon color */
+    font-size: 1rem;
+}
+/* Flags Section */
+/* body {
+            
+            background-color: #000;
+            color: #fff;
+            padding: 20px;
+        } */
+
+        .supplier-header {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 30px;
+        }
+
+        .supplier-item {
+            /* Container for the flag, country name, and shop link */
+            display: flex;
+            align-items: center;
+            padding: 15px 0;
+            cursor: pointer;
+            transition: background-color 0.2s, transform 0.2s;
+            margin-bottom: 10px; /* Space between items */
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1); /* Subtle separator */
+        }
+
+        .supplier-item:hover {
+            /* Subtle hover effect */
+            background-color: rgba(255, 255, 255, 0.05);
+            transform: translateY(-2px);
+            border-radius: 5px;
+        }
+
+        .flag {
+            /* Style for the flag images */
+            width: 40px; /* Adjust size as needed */
+            height: 30px; /* Adjust size as needed */
+            margin-right: 15px;
+            object-fit: cover;
+            border: 1px solid rgba(255, 255, 255, 0.2); /* Light border for flags */
+        }
+
+        .supplier-info {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .country-name {
+            font-size: 0.8rem;
+            font-weight: bold;
+            color:#000;
+        }
+
+        .shop-link {
+            font-size: 0.9rem;
+            color: #fff; /* Keep text white */
+            text-decoration: none;
+            opacity: 0.7; /* Make the shop link slightly dimmer */
+        }
+
+        .shop-link:hover {
+            opacity: 1;
+            color: #fff;
+            text-decoration: underline;
+        }
+
+        /* Adjusting for the layout in the image (3 columns) */
+        .row-cols-xl-5 > * {
+            flex: 0 0 auto;
+            width: 20%; /* 100% / 5 items per row */
+        }
+
+        /* Fallback for smaller screens (e.g., 2 items per row on mobile) */
+        @media (max-width: 992px) {
+            .row-cols-xl-5 > * {
+                width: 50%;
+            }
+        }
+        /* Newsletter Section */
+        /* Custom CSS for the Newsletter Component */
+
+
+   .newsletter-section {
+    /* Matches the light gray background in the image */
+    background-color: #f7f8f9; 
+    padding: 60px 0; /* Add vertical padding */
+    width: 100%;
+}
+
+.newsletter-section h3 {
+    /* Adjustments for the main heading */
+    font-size: 1.5rem;
+    font-weight: 600; /* Bolder than default */
+    color: #333;
+}
+
+.newsletter-section p {
+    /* Adjustments for the sub-text */
+    font-size: 1rem;
+    color: #6c757d;
+}
+
+/* --- Form Styling --- */
+
+/* Targets the form container to manage the overall shape and alignment */
+#newsletterForm {
+    border-radius: 4px; /* Slight rounding for the whole container */
+    overflow: hidden; /* Important for clean edges with input and button */
+}
+
+/* Custom styles for the input group text (Email icon) */
+.custom-input-group-text {
+    background-color: white; /* White background for the icon area */
+    border: none;
+    border-right: 1px solid #ced4da; /* Optional: adds a slight divider */
+    color: #999; /* Icon color */
+    padding-left: 15px; /* Extra padding for spacing */
+}
+
+/* Custom styles for the email input field */
+.custom-form-control {
+    padding: 0.75rem 1rem; /* Increase padding to match the image height */
+    box-shadow: none !important; /* Remove default focus shadow */
+    height: auto; /* Allow padding to define height */
+}
+
+/* Styles for the "Subscribe" button */
+.custom-subscribe-btn {
+    /* Matches the bright blue color */
+    background-color: #007bff; 
+    border: none;
+    padding: 0.75rem 1.5rem; /* Increase padding to match the image size */
+    font-weight: 500;
+    transition: background-color 0.2s;
+    /* Ensure the button is not compressed in the flex layout */
+    flex-shrink: 0; 
+}
+
+.custom-subscribe-btn:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+}
+/* footer section */
+/* Custom background color for the main footer section */
+.custom-footer {
+    background-color: #ffffff; /* Use a light color similar to the image */
+}
+
+/* Custom background color for the copyright bar */
+.copyright-bar {
+    background-color: #f5f5f5; /* Light grey background for the bottom strip */
+    border-top: 1px solid #e9e9e9; /* Optional light border for separation */
+}
+
+/* Styling for the brand icon container */
+.brand-bag {
+    background-color: #4c8bf5; /* Blue color for the bag icon background */
+    width: 40px;
+    height: 40px;
+    border-radius: 8px; /* Slightly rounded corners */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* Black rectangular button */
+.store-btn {
+    background-color: #000;
+    padding: 10px 14px;
+    border-radius: 10px;
+    text-decoration: none;
+    display: inline-flex;
+    gap: 10px;
+    width: 180px;
+}
+
+/* Icon size */
+.store-icon {
+    width: 28px;
+    height: 28px;
+}
+
+/* Text styling */
+.store-text small {
+    font-size: 10px;
+    color: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+
+.store-text span {
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
+    line-height: 14px;
+}
+
+
+
+/* Styling for the Brand text next to the bag icon */
+.brand-text {
+    color: #4c8bf5; /* Blue color for the Brand text */
+    font-weight: bold;
+}
+
+/* Styling for links in the list (making them look smaller and muted) */
+.small-text {
+    font-size: 0.875em; /* Smaller font size */
+}
+
+/* Styling for the social media icons */
+.social-icon-circle {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: #e0e0e0; /* Light grey background for the icons */
+    color: #888; /* Darker color for the icon itself */
+    font-size: 0.875em;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.social-icon-circle:hover {
+    background-color: #d0d0d0;
+    color: #555;
+}
+
+/* Adjusting the width of the app store buttons */
+.app-store-btn {
+    max-width: 150px; /* Constrain image width to match the visual */
+    height: auto;
+    border-radius: 6px;
+}
+
+/* Styling the language selector dropdown */
+.dropdown .text-dark {
+    color: #343a40 !important;
+}
+/* page 2 computer and tech */
+body {
+    background-color: #f8f9fa; /* Light grey background */
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+a{
+    text-decoration:none;
+    color:#333;
+    
+}
+.results-bar{
+ border: 1px solid rgba(0, 0, 0, 0.1);  
+
+
+}
+
+
+/* --- Sidebar Styling --- */
+.sidebar-filters .section-title {
+    font-size: 1.1em;
+    color: #333;
+}
+
+.filter-section {
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+    margin-bottom: 15px !important; /* Ensure separation */
+}
+/* 1. Style the main filter container (optional, but good practice) */
+.active-filters-tags {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px; /* Control space between badges and link */
+}
+
+/* 2. Overwrite the default Bootstrap badge style for the new look */
+.custom-badge {
+    /* Remove default blue background and replace with white background */
+    background-color: white !important; 
+    /* Add the blue border */
+    border: 1px solid #007bff; /* Use your main brand blue */
+    /* Set text color to dark/black */
+    color: #333 !important; 
+    /* Remove the 'rounded-pill' styling if you want rectangular boxes, 
+       or keep it if you want slightly rounded corners (which the new design has) */
+    border-radius: 4px; 
+    /* Adjust padding to be less chunky than default pill */
+    padding: 0.35em 0.6em;
+    font-weight: 400; /* Standard font weight */
+    line-height: 1.5; /* Ensure vertical alignment is good */
+    display: flex; /* Helps align the text and the close button */
+    align-items: center;
+}
+
+/* 3. Style the Close Button to be a dark 'x' */
+/* We target the default Bootstrap close button inside our custom badge */
+.custom-badge .btn-close {
+    /* Revert the close button color from white to dark/black */
+    filter: invert(0) grayscale(100%) brightness(0.2); /* Makes the button icon black/dark grey */
+    opacity: 0.6; /* Slight transparency */
+    margin-left: 8px; /* Space between the text and the 'x' */
+    width: 0.5em; /* Make the button target smaller */
+    height: 0.5em; /* Make the button target smaller */
+}
+
+.custom-badge .btn-close:hover {
+    opacity: 0.8; 
+}
+
+/* 4. Style the 'Clear all filter' link */
+.clear-all-link {
+    /* Set the text color to match the blue border */
+    color: #007bff; 
+    text-decoration: none; /* Remove underline */
+    font-size: 1rem;
+    font-weight: 500;
+    margin-left: 10px; /* Add space from the last filter tag */
+}
+
+.clear-all-link:hover {
+    color: #0056b3; /* Darker blue on hover */
+}
+
+/* 5. Adjust the star icon color (if using Bootstrap Icons) */
+.custom-badge .bi-star-fill {
+    color: #ffc107 !important; /* Standard Bootstrap warning/yellow color */
+}
+
+.filter-list a, .form-check-label {
+    font-size: 0.95em;
+    line-height: 2.2;
+}
+
+.see-all-link {
+    font-size: 0.85em;
+    color: #4a90e2; /* Blue link color */
+    text-decoration: none;
+    display: inline-block;
+}
+
+.filter-section h6 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 10px;
+    cursor: pointer;
+}
+
+/* --- Product Bar & Active Filters --- */
+.custom-sort {
+    max-width: 150px;
+    font-size: 0.9rem;
+    color: #333;
+    border-color: #ddd;
+}
+
+.view-toggles .btn-light {
+    border: 1px solid #ddd;
+    color: #888;
+}
+
+.view-toggles .btn-light.active {
+    background-color: #4a90e2; /* Blue active background */
+    color: #fff;
+    border-color: #4a90e2;
+}
+
+.custom-badge {
+    background-color: #4a90e2; /* Blue badge color */
+    color: #fff;
+    padding: 0.4em 0.8em;
+    font-size: 0.9rem;
+}
+
+.custom-badge .btn-close {
+    font-size: 0.6em;
+    opacity: 1;
+    margin-left: 0.5rem;
+}
+
+.clear-all-link {
+    color: #888;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+/* --- Product Card Styling --- */
+.product-card {
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    transition: box-shadow 0.3s;
+}
+
+.product-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.card-img-container {
+    display: flex;
+    justify-content: center; /* horizontally center image */
+    align-items: center;     /* vertically center image */
+    height: 200px;           /* consistent height for all cards */
+    position: relative;
+    overflow: hidden;
+}
+.card-img-container img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain; /* keeps aspect ratio without stretching */
+}
+
+.card-img-top {
+    height: 180px;
+    width: auto;
+    object-fit: contain;
+}
+
+.wishlist-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+.current-price {
+    color: #333;
+    font-size: 1.25em;
+}
+
+.old-price {
+    font-size: 0.85em;
+}
+
+.rating-score {
+    background-color: #4a90e2; /* Blue background for score */
+    color: #fff;
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-size: 0.8em;
+    font-weight: bold;
+}
+
+.product-description {
+    font-size: 0.9em;
+    line-height: 1.3;
+}
+/* Show pages section */
+/* Custom styling for the dropdown button */
+.custom-dropdown {
+    background-color: #f8f9fa; /* Light background color */
+    border: 1px solid #dee2e6; /* Light border */
+    color: #333; /* Dark text color */
+    padding: 0.375rem 0.75rem; /* Standard button padding */
+    border-radius: 0.25rem; /* Standard border radius */
+    font-size: 0.9rem;
+}
+
+/* --- Pagination Customization --- */
+.custom-pagination .page-item .page-link {
+    /* Set dimensions for a square, consistent look */
+    width: 36px; 
+    height: 36px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0 !important; /* Remove Bootstrap default radius */
+    margin-left: -1px; /* Overlap borders slightly */
+    color: #333;
+    background-color: #fff;
+    border-color: #dee2e6;
+}
+
+/* Active Page */
+.custom-pagination .page-item.active .page-link {
+    background-color: #fff; /* Active page background is white */
+    border-color: #dee2e6;
+    color: #333;
+    font-weight: bold;
+}
+
+/* Disabled/Inactive (Previous) Button */
+.custom-pagination .page-item.disabled .page-link {
+    background-color: #f8f9fa; /* Light grey background for disabled state */
+    color: #888; /* Lighter text color */
+}
+
+/* First and Last items need adjusted borders to look connected */
+.custom-pagination .page-item:first-child .page-link {
+    border-top-left-radius: 0.25rem !important; 
+    border-bottom-left-radius: 0.25rem !important;
+}
+
+.custom-pagination .page-item:last-child .page-link {
+    border-top-right-radius: 0.25rem !important; 
+    border-bottom-right-radius: 0.25rem !important;
+}
+
+/* Hover effect */
+.custom-pagination .page-item:not(.active) .page-link:hover {
+    background-color: #f0f0f0;
+}
+.btn-secondary{
+    color:#000;
+    display:block;
+    margin:auto;
+    height:30px;
+    width:150px;
+    background-color: #0056b3;
+}
+.rating .star {
+    color: #FFD700; /* Yellow color */
+    font-size: 13px;
+    /* background: rgba(255, 215, 0, 0.2);  */
+    padding: 2px 4px;
+    border-radius: 4px;
+    margin-right: 2px;
+}
+/* .review-count{
+     color: #FFD700;
+} */
+ /* other Section */
+ .filter-section {
+            padding: 15px 0;
+            border-bottom: 1px solid #eee;
+        }
+        .filter-title {
+            cursor: pointer;
+            font-weight: 600;
+            padding-bottom: 5px;
+        }
+       .product-item {
+    border: 1px solid #e7e7e7;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    padding: 15px;
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap; /* Fix */
+}
+
+.product-image-container {
+    width: 120px;
+    margin-right: 15px;
+    flex-shrink: 0;
+}
+
+.product-image-container img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 3px;
+}
+
+.product-details {
+    flex: 1; /* Fix */
+}
+
+        .rating-stars {
+            color: #ffc107; /* Bootstrap warning color for stars */
+            font-size: 1.1rem;
+        }
+        .price-original {
+            text-decoration: line-through;
+            color: #999;
+            font-size: 0.9em;
+            margin-left: 10px;
+        }
+        /* Custom radio/checkbox styling for the list appearance */
+        .form-check-label {
+            width: 100%;
+            cursor: pointer;
+        }
+        /* page 4 home-interiors */
+        /* Style for the whole page background */
+body {
+    background-color: #f7f9fa; /* Light grey/off-white background */
+}
+.c1{
+    font-size: 25px;
+}
+
+/* Custom styling for the individual cart item cards */
+.custom-cart-item-card {
+    border-radius: 8px; /* Slightly rounded corners */
+    border: 1px solid #e0e0e0; /* Light grey border */
+}
+
+/* Style for the image placeholder (to simulate the image area) */
+.item-image-placeholder {
+    width: 100px; /* Adjust size as needed */
+    height: 150px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    background-color: #e9ecef; /* Placeholder color */
+    /* border-radius: 4px;
+    overflow: hidden; */
+    /* In a real app, this would be an <img> tag with a specific source */
+    /* Example: object-fit: cover; */
+}
+.item-image-placeholder img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;  /* prevents distortion */
+}
+
+/* Style for the coupon 'Apply' button to match the image */
+.custom-apply-btn {
+    background-color: #fff;
+    border-color: #dee2e6; /* Match input border */
+    color: #0d6efd; /* Blue text */
+    font-weight: 500;
+}
+
+/* Style for the quantity select dropdown to look like the image */
+.custom-qty-select select {
+    width: 50px; /* Narrower width for the select box */
+    padding-right: 20px !important; /* Ensure the arrow has space */
+    border-radius: 4px !important;
+}
+
+/* Style for the main checkout button (prominent green) */
+.custom-checkout-btn {
+    background-color: #28a745 !important; /* Bright green */
+    border-color: #28a745 !important;
+    font-weight: bold;
+    font-size: 1.25rem;
+}
+
+/* Minor adjustments for the summary box shadow */
+.card.shadow-sm {
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075) !important;
+}
+/* Custom CSS for the feature row */
+.feature-row {
+    background-color: #f8f9fa; /* Light grey background similar to the image */
+    border-radius: 8px; /* Slightly rounded corners */
+}
+
+.icon-circle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+    background-color: #e9ecef;
+    border-radius: 50%;
+    color: #6c757d;
+    font-size: 18px;   /* increase icon size */
+    line-height: 0;    /* fix alignment */
+}
+
+/* Custom CSS for the product cards section */
+.card {
+    border: 1px solid #dee2e6; /* Light border for the main saved for later container */
+    background-color: #fff;
+}
+
+.product-card {
+    border: none !important; /* Remove the individual card border applied by the HTML structure */
+    background-color: white;
+}
+
+.image-placeholder img {
+    /* To make the product images look like the ones in the screenshot */
+    display: block;
+    object-fit: contain; /* Ensures the whole image is visible within the container */
+    padding: 10px; /* Gives some space inside the placeholder */
+}
+
+/* Style for the "Move to cart" button */
+.move-to-cart-btn {
+    border-radius: 4px;
+    padding: 8px 12px;
+    font-size: 0.85rem;
+    white-space: nowrap; /* Prevents text wrapping on the button */
+    /* Custom styling to match the blue in the image */
+    --bs-btn-color: #0d6efd;
+    --bs-btn-border-color: #e9ecef; /* Lighter border color */
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: #0d6efd;
+    --bs-btn-hover-border-color: #0d6efd;
+}
+
+/* Hide the placeholder images on small screens if necessary for better responsiveness, 
+   but we'll keep them for completeness. */
+ /* Custom CSS for the Discount Banner */
+
+/* The main container styling */
+.banner-container {
+    /* Custom blue color (adjust HEX code as needed) */
+    background-color: #007bff; 
+    border-radius: 8px;
+    position: relative; /* Needed for positioning the angled pseudo-element */
+    overflow: hidden; /* Ensures the angled piece doesn't spill out */
+}
+
+/* Pseudo-element for the Angled Effect */
+.banner-container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* A slightly darker or different shade of blue for the angled part */
+    background-color: rgba(0, 0, 0, 0.1); 
+    
+    /* The magic: creates an angled cut in the element */
+    /* The coordinates define the four corners: top-left, top-right, bottom-right, bottom-left */
+    /* 100% 0 is top right corner
+       85% 100% is 15% from the right at the bottom */
+    clip-path: polygon(70% 0, 100% 0, 100% 100%, 85% 100%); 
+    
+    /* Adjust these values (70% and 85%) to change the angle and position of the cut. */
+
+    /* Ensure the pseudo-element is behind the content */
+    z-index: 1; 
+}
+
+/* Ensure text and button are above the angled pseudo-element */
+.row {
+    position: relative;
+    z-index: 2; 
+}
+
+/* Adjust text styles */
+.banner-title {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.banner-subtitle {
+    font-size: 1rem;
+    opacity: 0.85; /* Make the subtitle slightly dimmer */
+}
+
+/* Button style adjustments (using Bootstrap's btn-warning class for orange) */
+.shop-now-btn {
+    padding: 12px 30px;
+    border-radius: 6px;
+    /* Optional: Fine-tune the orange color if default is not exact */
+    background-color: #ff9800 !important; 
+    border-color: #ff9800 !important;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+    .banner-title {
+        font-size: 1.4rem;
+    }
+    .banner-subtitle {
+        font-size: 0.85rem;
+    }
+}
+/* page 5 clothes and wear */
+
+ .thumbnail-img {
+            width: 60px;
+            height: 60px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            cursor: pointer;
+            object-fit: contain;
+            padding: 5px;
+        }
+
+        .thumbnail-img.active {
+            border: 2px solid #007bff;
+        }
+
+        .main-img {
+            width: 100%;
+            border: 1px solid #eee;
+            border-radius: 5px;
+            object-fit: contain;
+            padding: 10px;
+        }
+
+        .price-box {
+            background: #fff5eb;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .supplier-card {
+            border: 1px solid #e8e8e8;
+            border-radius: 10px;
+            padding: 10px;
+           font-size:10px;
+        }
+        .btn-primary{
+          font-size:15px;
+        }
+        .btn-outline-secondary{
+            font-size:15px;
+        }
+        .c1{
+            color:#007bff;
+            font-size:15px;
+        }
+        /* Custom CSS for the Related Products section */
+.related-products-section {
+    font-family: Arial, sans-serif; /* Example font */
+}
+
+.product-card {
+    /* Ensures the image container dictates the width */
+    max-width: 100%; 
+    height: 100%;
+}
+
+.product-image-container {
+    /* Sets the aspect ratio and background color */
+    background-color: #f7f7f7; /* Light gray background */
+    padding: 0;
+    overflow: hidden;
+    position: relative;
+    border-radius: 5px; /* Subtle rounding, if needed */
+}
+
+/* Maintain a square shape for the image containers using a padding hack */
+.product-image-container::before {
+    content: "";
+    display: block;
+    padding-top: 100%; /* 1:1 aspect ratio */
+}
+
+.product-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: contain; /* Shrinks image to fit */
+    background-repeat: no-repeat;
+    background-position: center; /* Centers the image */
+    padding: 1rem; /* Simulate the padding from the image container */
+    box-sizing: border-box;
+}
+
+/* Specific image placeholders 
+   Note: Replace these with your actual image URLs or an <img> tag 
+*/
+.product-wallet {
+    background-image: url('../assets/image/cloth/6.png'); /* Blue */
+}
+
+.product-watch {
+    background-image: url('../assets/image/tech/8.png'); /* Light Gray */
+}
+
+.product-headphones {
+    background-image: url('../assets/image/tech/9.png'); /* White */
+}
+
+.product-shorts {
+    background-image: url('../assets/image/cloth/4.png'); /* Denim Blue */
+}
+
+.product-kettle {
+    background-image: url('../assets/image/tech/10.png'); /* Black */
+}
+
+.product-rack {
+    background-image: url('../assets/image/interior/7.png'); /* Brown/Tan */
+}
+
+/* Text Styling */
+.product-name {
+    font-size: 0.9rem;
+    color: #333;
+    /* You may need to adjust the font-weight to match the image */
+}
+
+.product-price {
+    font-size: 0.85rem;
+    color: #888 !important; /* Overriding Bootstrap's text-muted */
+}

@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home-interiors</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg top-navbar">
+            <div class="container-fluid">
+                <a class="navbar-brand navbar-brand-custom" href="#">
+                    <i class="fa-solid fa-box-open"></i> Brand
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#topNavbarCollapse" aria-controls="topNavbarCollapse" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="topNavbarCollapse">
+                    <div class="input-group ms-auto me-3 search-input-group" style="max-width: 500px;">
+                        <input type="text" class="form-control" placeholder="Search" aria-label="Search">
+                        <select class="form-select" aria-label="All category">
+                            <option selected>All category</option>
+                            <option value="1">Category 1</option>
+                            <option value="2">Category 2</option>
+                        </select>
+                        <button class="btn btn-primary" type="button">Search</button>
+                    </div>
+                    <ul class="navbar-nav mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#"><i class="fas fa-user"></i>
+                                <br>
+                                Profile</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#"><i class="fas fa-comment-dots"></i>
+                                <br>
+                                Message</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#"><i class="fas fa-clipboard-list"></i>
+                                <br>
+                                Orders</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#"><i class="fas fa-shopping-cart"></i>
+                                <br>
+                                My cart</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <!-- cart section -->
+         <div class="container py-5">
+    <h1 class="mb-4 c1">My cart (3)</h1>
+
+    <div class="row">
+        <div class="col-lg-8">
+            
+            <div class="card mb-3 custom-cart-item-card">
+                <div class="row g-0 align-items-center">
+                    <div class="col-md-2 p-3">
+                        <div class="item-image-placeholder">
+                            <img src="assets/image/cloth/1.png" alt="">
+                                                    </div>
+                    </div>
+                    <div class="col-md-7">
+                        <div class="card-body py-2">
+                            <h5 class="card-title mb-1">T-shirts with multiple colors, for men and lady</h5>
+                            <p class="card-text text-muted mb-1">Size: medium, Color: blue, Material: Plastic</p>
+                            <p class="card-text text-muted mb-2">Seller: Artel Market</p>
+                            <a href="#" class="card-link text-danger remove-btn">Remove</a>
+                            <span class="text-muted mx-2">|</span>
+                            <a href="#" class="card-link text-muted save-later-btn">Save for later</a>
+                        </div>
+                    </div>
+                    <div class="col-md-3 d-flex flex-column align-items-end pe-4">
+                        <p class="item-price fw-bold mb-2">$78.99</p>
+                        <div class="input-group input-group-sm mb-2 custom-qty-select">
+                            <span class="input-group-text bg-white border-0 py-0">Qty:</span>
+                            <select class="form-select form-select-sm border-0 shadow-sm" aria-label="Quantity select">
+                                <option value="1">1</option>
+                                <option value="9" selected>9</option>
+                                <option value="10">10</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card mb-3 custom-cart-item-card">
+                <div class="row g-0 align-items-center">
+                    <div class="col-md-2 p-3">
+                        <div class="item-image-placeholder">
+                            <img src="assets/image/cloth/5.png" alt="">
+                                                     </div>
+                    </div>
+                    <div class="col-md-7">
+                        <div class="card-body py-2">
+                            <h5 class="card-title mb-1">T-shirts with multiple colors, for men and lady</h5>
+                            <p class="card-text text-muted mb-1">Size: medium, Color: blue, Material: Plastic</p>
+                            <p class="card-text text-muted mb-2">Seller: Best factory LLC</p>
+                            <a href="#" class="card-link text-danger remove-btn">Remove</a>
+                            <span class="text-muted mx-2">|</span>
+                            <a href="#" class="card-link text-muted save-later-btn">Save for later</a>
+                        </div>
+                    </div>
+                    <div class="col-md-3 d-flex flex-column align-items-end pe-4">
+                        <p class="item-price fw-bold mb-2">$39.00</p>
+                        <div class="input-group input-group-sm mb-2 custom-qty-select">
+                            <span class="input-group-text bg-white border-0 py-0">Qty:</span>
+                            <select class="form-select form-select-sm border-0 shadow-sm" aria-label="Quantity select">
+                                <option value="1">1</option>
+                                <option value="3" selected>3</option>
+                                <option value="10">10</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mb-3 custom-cart-item-card">
+                <div class="row g-0 align-items-center">
+                    <div class="col-md-2 p-3">
+                        <div class="item-image-placeholder">
+                            <img src="assets/image/interior/6.png" alt="">
+                                                    </div>
+                    </div>
+                    <div class="col-md-7">
+                        <div class="card-body py-2">
+                            <h5 class="card-title mb-1">T-shirts with multiple colors, for men and lady</h5>
+                            <p class="card-text text-muted mb-1">Size: medium, Color: blue, Material: Plastic</p>
+                            <p class="card-text text-muted mb-2">Seller: Artel Market</p>
+                            <a href="#" class="card-link text-danger remove-btn">Remove</a>
+                            <span class="text-muted mx-2">|</span>
+                            <a href="#" class="card-link text-muted save-later-btn">Save for later</a>
+                        </div>
+                    </div>
+                    <div class="col-md-3 d-flex flex-column align-items-end pe-4">
+                        <p class="item-price fw-bold mb-2">$170.50</p>
+                        <div class="input-group input-group-sm mb-2 custom-qty-select">
+                            <span class="input-group-text bg-white border-0 py-0">Qty:</span>
+                            <select class="form-select form-select-sm border-0 shadow-sm" aria-label="Quantity select">
+                                <option value="1" selected>1</option>
+                                <option value="3">3</option>
+                                <option value="10">10</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="d-flex justify-content-between mt-5">
+                <a href="#" class="btn btn-primary d-flex align-items-center">
+                    <i class="fas fa-arrow-left me-2"></i> Back to shop
+                </a>
+                <a href="#" class="btn btn-link text-danger text-decoration-none">Remove all</a>
+            </div>
+
+        </div>
+
+        <div class="col-lg-4">
+            <div class="card p-3 shadow-sm">
+                <div class="mb-4">
+                    <p class="fw-bold mb-2">Have a coupon?</p>
+                    <div class="input-group">
+                        <input type="text" class="form-control" placeholder="Add coupon" aria-label="Coupon code">
+                        <button class="btn btn-outline-secondary custom-apply-btn" type="button">Apply</button>
+                    </div>
+                </div>
+
+                <div class="border-top pt-3">
+                    <div class="d-flex justify-content-between mb-1">
+                        <span>Subtotal:</span>
+                        <span id="summary-subtotal">$1403.97</span>
+                    </div>
+                    <div class="d-flex justify-content-between mb-1">
+                        <span>Discount:</span>
+                        <span class="text-danger" id="summary-discount">− $60.00</span>
+                    </div>
+                    <div class="d-flex justify-content-between mb-3">
+                        <span>Tax:</span>
+                        <span class="text-success" id="summary-tax">+ $14.00</span>
+                    </div>
+                </div>
+
+                <div class="d-flex justify-content-between border-top pt-3 align-items-center">
+                    <p class="fw-bold fs-5 mb-0">Total:</p>
+                    <p class="fw-bold fs-5 mb-0" id="summary-total">$1357.97</p>
+                </div>
+                
+                <button class="btn btn-success btn-lg mt-3 custom-checkout-btn" id="checkout-btn">Checkout</button>
+                
+                <div class="text-center mt-3">
+                    <span class="small text-muted me-2">
+                        <img src="assets/image/payment/Logo4.png" alt="" height="25px" width="25px"> • <img src="assets/image/payment/Logo2.png" alt=""> • <img src="assets/image/payment/Logo1.png" alt=""> . <img src="assets/image/payment/Logo.png" alt=""> <img src="assets/image/payment/image 21.png" alt="">
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- section 2 -->
+ <div class="container my-5">
+    <div class="row feature-row mb-5 py-3 mx-0">
+        <div class="col-md-4 d-flex align-items-center">
+            <div class="icon-circle me-3"><i class="bi bi-lock-fill"></i></div>
+            <div>
+                <small class="text-secondary fw-bold">Secure payment</small>
+                <p class="mb-0 small text-muted">Have you ever finally just</p>
+            </div>
+        </div>
+        <div class="col-md-4 d-flex align-items-center">
+            <div class="icon-circle me-3"><i class="bi bi-chat-dots-fill"></i></div>
+            <div>
+                <small class="text-secondary fw-bold">Customer support</small>
+                <p class="mb-0 small text-muted">Have you ever finally just</p>
+            </div>
+        </div>
+        <div class="col-md-4 d-flex align-items-center">
+            <div class="icon-circle me-3"><i class="bi bi-truck-fill"></i></div>
+            <div>
+                <small class="text-secondary fw-bold">Free delivery</small>
+                <p class="mb-0 small text-muted">Have you ever finally just</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="card shadow-sm p-4">
+        <h5 class="fw-bold mb-4">Saved for later</h5>
+        <div class="row g-4">
+            <div class="col-lg-3 col-md-6 col-sm-12">
+                <div class="product-card border p-2">
+                    <div class="image-placeholder ratio ratio-1x1 mb-2 bg-light-subtle d-flex align-items-center justify-content-center">
+                        <img src="assets/image/tech/2.jpg" alt="Tablet" class="img-fluid">
+                    </div>
+                    <p class="price fw-bold mb-1">$99.50</p>
+                    <p class="name mb-0 small text-dark">GoPro HERO6 4K Action</p>
+                    <p class="description mb-3 small text-muted">Camera - Black</p>
+                    <button class="btn btn-sm btn-outline-primary w-100 move-to-cart-btn">
+                        <i class="bi bi-cart-fill me-1"></i> Move to cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-12">
+                <div class="product-card border p-2">
+                    <div class="image-placeholder ratio ratio-1x1 mb-2 bg-light-subtle d-flex align-items-center justify-content-center">
+                        <img src="assets/image/tech/4.png" alt="Smartphone" class="img-fluid">
+                    </div>
+                    <p class="price fw-bold mb-1">$99.50</p>
+                    <p class="name mb-0 small text-dark">GoPro HERO6 4K Action</p>
+                    <p class="description mb-3 small text-muted">Camera - Black</p>
+                    <button class="btn btn-sm btn-outline-primary w-100 move-to-cart-btn">
+                        <i class="bi bi-cart-fill me-1"></i> Move to cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-12">
+                <div class="product-card border p-2">
+                    <div class="image-placeholder ratio ratio-1x1 mb-2 bg-light-subtle d-flex align-items-center justify-content-center">
+                        <img src="assets/image/tech/8.png" alt="Watch" class="img-fluid">
+                    </div>
+                    <p class="price fw-bold mb-1">$99.50</p>
+                    <p class="name mb-0 small text-dark">GoPro HERO6 4K Action</p>
+                    <p class="description mb-3 small text-muted">Camera - Black</p>
+                    <button class="btn btn-sm btn-outline-primary w-100 move-to-cart-btn">
+                        <i class="bi bi-cart-fill me-1"></i> Move to cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-12">
+                <div class="product-card border p-2">
+                    <div class="image-placeholder ratio ratio-1x1 mb-2 bg-light-subtle d-flex align-items-center justify-content-center">
+                        <img src="assets/image/tech/7.png" alt="Laptop" class="img-fluid">
+                    </div>
+                    <p class="price fw-bold mb-1">$99.50</p>
+                    <p class="name mb-0 small text-dark">GoPro HERO6 4K Action</p>
+                    <p class="description mb-3 small text-muted">Camera - Black</p>
+                    <button class="btn btn-sm btn-outline-primary w-100 move-to-cart-btn">
+                        <i class="bi bi-cart-fill me-1"></i> Move to cart
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- 4th section -->
+ <div class="container my-5">
+    <div class="banner-container p-4 p-md-5">
+        <div class="row align-items-center">
+            <div class="col-9 col-lg-10 text-white">
+                <h2 class="banner-title mb-2">Super discount on more than 100 USD</h2>
+                <p class="banner-subtitle mb-0">Have you ever finally just write dummy info</p>
+            </div>
+            
+            <div class="col-3 col-lg-2 d-flex justify-content-end">
+                <button class="btn btn-warning btn-lg fw-bold shop-now-btn">Shop now</button>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Footer Alibaba -->
+      <footer class="custom-footer py-5">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-md-4 mb-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="brand-bag me-2">
+                            <i class="fas fa-shopping-bag fa-lg text-white"></i>
+                        </div>
+                        <h4 class="mb-0 brand-text">Brand</h4>
+                    </div>
+                    <p class="text-muted small-text mb-3">
+                        Best information about the company gies here but now lorem ipsum is
+                    </p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon-circle me-2"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon-circle me-2"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon-circle me-2"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon-circle me-2"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-2 mb-4">
+                    <h6 class="mb-3 fw-bold text-dark">About</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-muted text-decoration-none small-text">About Us</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Find store</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Categories</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Blogs</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-md-2 mb-4">
+                    <h6 class="mb-3 fw-bold text-dark">Partnership</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-muted text-decoration-none small-text">About Us</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Find store</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Categories</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Blogs</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-md-2 mb-4">
+                    <h6 class="mb-3 fw-bold text-dark">Information</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Help Center</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Money Refund</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Shipping</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Contact us</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-md-2 mb-4">
+                    <h6 class="mb-3 fw-bold text-dark">For users</h6>
+                    <ul class="list-unstyled mb-4">
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Login</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Register</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Settings</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">My Orders</a></li>
+                    </ul>
+
+                   <div class="get-app">
+    <h6 class="mb-3 fw-bold text-dark">Get app</h6>
+
+    <!-- App Store Button -->
+    <a href="#" class="store-btn d-flex align-items-center mb-2">
+        <img src="assets/image/book/apple-3383931_1280.webp" class="store-icon" alt="App Store Icon">
+        <div class="store-text">
+            <small>Download on the</small><br>
+            <span>App Store</span>
+        </div>
+    </a>
+
+    <!-- Google Play Button -->
+    <a href="#" class="store-btn d-flex align-items-center">
+        <img src="assets/image/book/play.jpg" class="store-icon" alt="Google Play Icon">
+        <div class="store-text">
+            <small>GET IT ON</small><br>
+            <span>Google Play</span>
+        </div>
+    </a>
+</div>
+
+                </div>
+
+            </div>
+        </div>
+
+        <div class="copyright-bar mt-5 py-3">
+            <div class="container d-flex justify-content-between align-items-center">
+                <p class="mb-0 text-muted small-text">© 2023 Ecommerce.</p>
+                <div class="dropdown">
+                    <a class="text-dark text-decoration-none dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        <img src="assets/image/Flags/US@2x.png" alt=""> English
+                    </a>
+
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Spanish</a></li>
+                        <li><a class="dropdown-item" href="#">French</a></li>
+                        <li><a class="dropdown-item" href="#">German</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+</html>

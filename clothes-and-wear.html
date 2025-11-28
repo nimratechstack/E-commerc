@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clothes and wear</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg top-navbar">
+            <div class="container-fluid">
+                <a class="navbar-brand navbar-brand-custom" href="#">
+                    <i class="fa-solid fa-box-open"></i> Brand
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#topNavbarCollapse" aria-controls="topNavbarCollapse" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="topNavbarCollapse">
+                    <div class="input-group ms-auto me-3 search-input-group" style="max-width: 500px;">
+                        <input type="text" class="form-control" placeholder="Search" aria-label="Search">
+                        <select class="form-select" aria-label="All category">
+                            <option selected>All category</option>
+                            <option value="1">Category 1</option>
+                            <option value="2">Category 2</option>
+                        </select>
+                        <button class="btn btn-primary" type="button">Search</button>
+                    </div>
+                    <ul class="navbar-nav mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#"><i class="fas fa-user"></i>
+                                <br>
+                                Profile</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#"><i class="fas fa-comment-dots"></i>
+                                <br>
+                                Message</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#"><i class="fas fa-clipboard-list"></i>
+                                <br>
+                                Orders</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#"><i class="fas fa-shopping-cart"></i>
+                                <br>
+                                My cart</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <nav class="navbar navbar-expand-lg main-navbar">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="allCategoryDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                <i class="fas fa-bars me-2"></i>All category
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="allCategoryDropdown">
+                                <li><a class="dropdown-item" href="#">Category 1</a></li>
+                                <li><a class="dropdown-item" href="#">Category 2</a></li>
+                                <li><a class="dropdown-item" href="#">Category 3</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Hot offers</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Gift boxes</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Projects</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Menu item</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="helpDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Help
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="helpDropdown">
+                                <li><a class="dropdown-item" href="#">FAQ</a></li>
+                                <li><a class="dropdown-item" href="#">Support</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item dropdown">
+
+                            <button class="btn btn-link nav-link dropdown-toggle" id="languageCurrencyDropdown"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                English, USD
+                            </button>
+
+
+                            <ul class="dropdown-menu" aria-labelledby="languageCurrencyDropdown">
+                                <li><a class="dropdown-item" href="#">Español, EUR</a></li>
+                                <li><a class="dropdown-item" href="#">Français, GBP</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                              <button class="nav-link dropdown-toggle d-flex align-items-center gap-2" id="shipToDropdown"
+                                role="button" data-bs-toggle="dropdown" aria-expanded="false">
+
+                                <span>Ship to</span>
+                                <img src="assets/image/Flags/Australia.png" alt="" height="20" width="20">
+                            </button>
+                            <ul class="dropdown-menu" aria-labelledby="shipToDropdown">
+                                <li><a class="dropdown-item" href="#">USA <img src="https://flagcdn.com/w20/us.png"
+                                            alt="USA Flag" class="ms-2" style="height: 15px;"></a></li>
+                                <li><a class="dropdown-item" href="#">France <img src="https://flagcdn.com/w20/fr.png"
+                                            alt="France Flag" class="ms-2" style="height: 15px;"></a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- 2nd section -->
+   <div class="container py-5">
+
+    <div class="row g-4">
+
+        <!-- Left: Image Section -->
+        <div class="col-lg-6">
+
+            <img src="assets/image/cloth/1.png" class="main-img" id="mainImage" alt="Product Image">
+
+            <div class="d-flex gap-2 mt-3">
+                <img src="/assets/image/Gallery/g2.png" class="thumbnail-img active" onclick="changeImage(this)">
+                <img src="/assets/image/Gallery/g5.png" class="thumbnail-img" onclick="changeImage(this)">
+                <img src="/assets/image/Gallery/g1.png" class="thumbnail-img" onclick="changeImage(this)">
+                <img src="/assets/image/Gallery/g4.png" class="thumbnail-img" onclick="changeImage(this)">
+                <img src="/assets/image/Gallery/g3.png" class="thumbnail-img" onclick="changeImage(this)">
+                <img src="/assets/image/Gallery/g6.png" class="thumbnail-img" onclick="changeImage(this)">
+            </div>
+
+        </div>
+
+        <!-- Middle: Product Details -->
+        <div class="col-lg-4">
+
+            <h4 class="fw-bold">Mens Long Sleeve T-shirt Cotton Base Layer Slim Muscle</h4>
+
+            <div class="d-flex align-items-center">
+                <i class="bi bi-star-fill text-warning"></i>
+                <i class="bi bi-star-fill text-warning"></i>
+                <i class="bi bi-star-fill text-warning"></i>
+                <i class="bi bi-star-fill text-warning"></i>
+                <i class="bi bi-star-half text-warning"></i>
+                <span class="ms-2 text-muted">9.3 • 32 reviews • 154 sold</span>
+            </div>
+
+            <div class="price-box mt-3">
+                <div class="d-flex justify-content-between">
+                    <div>
+                        <h5 class="text-danger fw-bold">$98.00</h5>
+                        <small>50–100 pcs</small>
+                    </div>
+                    <div>
+                        <h5 class="text-dark fw-bold">$90.00</h5>
+                        <small>100–700 pcs</small>
+                    </div>
+                    <div>
+                        <h5 class="text-dark fw-bold">$78.00</h5>
+                        <small>700+ pcs</small>
+                    </div>
+                </div>
+            </div>
+
+            <table class="table table-borderless mt-3">
+                <tr><td><b>Price:</b></td><td>Negotiable</td></tr>
+                <tr><td><b>Type:</b></td><td>Classic shoes</td></tr>
+                <tr><td><b>Material:</b></td><td>Plastic material</td></tr>
+                <tr><td><b>Design:</b></td><td>Modern nice</td></tr>
+                <tr><td><b>Customization:</b></td><td>Customized logo & custom packages</td></tr>
+                <tr><td><b>Protection:</b></td><td>Refund policy</td></tr>
+                <tr><td><b>Warranty:</b></td><td>2 years full warranty</td></tr>
+            </table>
+
+        </div>
+
+        <!-- Right: Supplier Card -->
+        <div class="col-lg-2">
+
+            <div class="supplier-card">
+                <div class="d-flex align-items-center mb-2">
+                    <img src="assets/image/cloth/img.jpg" alt="" height="60px" width="60px">
+                    <div class="ms-3">
+                        <b>Supplier</b><br>
+                        Guanjoi Trading LLC
+                    </div>
+                </div>
+
+                <p class="mb-1"><img src="assets/image/Flags/Australia.png" alt="" height="40px" width="40px"> Germany, Berlin</p>
+                <p class="mb-1"><i class="bi bi-shield-check text-success"></i> Verified Seller</p>
+                <p class="mb-3"><i class="bi bi-globe"></i> Worldwide Shipping</p>
+
+                <button class="btn btn-primary w-100 mb-2">Send Inquiry</button>
+                <button class="btn btn-outline-secondary w-100">Seller’s Profile</button>
+                <h6 class="c1"><img src="assets/image/Flags/s2.png" alt="" height="40px" width="40px">Save for later</h6>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+<!-- 3rd section -->
+ <section class="related-products-section my-5">
+    <div class="container">
+        <h2 class="mb-4">Related products</h2>
+        
+        <div class="row g-4 justify-content-center">
+            
+            <div class="col-6 col-sm-4 col-md-2">
+                <div class="product-card text-center">
+                    <div class="product-image-container bg-light p-3">
+                        <div class="product-image product-wallet"></div>
+                    </div>
+                    <p class="product-name mb-0 mt-2">Xiaomi Redmi 8 <br> Original</p>
+                    <p class="product-price text-muted">$32.00-$40.00</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-sm-4 col-md-2">
+                <div class="product-card text-center">
+                    <div class="product-image-container bg-light p-3">
+                        <div class="product-image product-watch"></div>
+                    </div>
+                    <p class="product-name mb-0 mt-2">Xiaomi Redmi 8 <br> Original</p>
+                    <p class="product-price text-muted">$32.00-$40.00</p>
+                </div>
+            </div>
+            
+            <div class="col-6 col-sm-4 col-md-2">
+                <div class="product-card text-center">
+                    <div class="product-image-container bg-light p-3">
+                        <div class="product-image product-headphones"></div>
+                    </div>
+                    <p class="product-name mb-0 mt-2">Xiaomi Redmi 8 <br> Original</p>
+                    <p class="product-price text-muted">$32.00-$40.00</p>
+                </div>
+            </div>
+            
+            <div class="col-6 col-sm-4 col-md-2">
+                <div class="product-card text-center">
+                    <div class="product-image-container bg-light p-3">
+                        <div class="product-image product-shorts"></div>
+                    </div>
+                    <p class="product-name mb-0 mt-2">Xiaomi Redmi 8  <br>Original</p>
+                    <p class="product-price text-muted">$32.00-$40.00</p>
+                </div>
+            </div>
+            
+            <div class="col-6 col-sm-4 col-md-2">
+                <div class="product-card text-center">
+                    <div class="product-image-container bg-light p-3">
+                        <div class="product-image product-kettle"></div>
+                    </div>
+                    <p class="product-name mb-0 mt-2">Xiaomi Redmi 8 <br> Original</p>
+                    <p class="product-price text-muted">$32.00-$40.00</p>
+                </div>
+            </div>
+            
+            <div class="col-6 col-sm-4 col-md-2">
+                <div class="product-card text-center">
+                    <div class="product-image-container bg-light p-3">
+                        <div class="product-image product-rack"></div>
+                    </div>
+                    <p class="product-name mb-0 mt-2">Xiaomi Redmi 8  <br>Original</p>
+                    <p class="product-price text-muted">$32.00-$40.00</p>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</section>
+<!-- 4th section -->
+ <div class="container my-5">
+    <div class="banner-container p-4 p-md-5">
+        <div class="row align-items-center">
+            <div class="col-9 col-lg-10 text-white">
+                <h2 class="banner-title mb-2">Super discount on more than 100 USD</h2>
+                <p class="banner-subtitle mb-0">Have you ever finally just write dummy info</p>
+            </div>
+            
+            <div class="col-3 col-lg-2 d-flex justify-content-end">
+                <button class="btn btn-warning btn-lg fw-bold shop-now-btn">Shop now</button>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Footer Alibaba -->
+  <footer class="custom-footer py-5">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-md-4 mb-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="brand-bag me-2">
+                            <i class="fas fa-shopping-bag fa-lg text-white"></i>
+                        </div>
+                        <h4 class="mb-0 brand-text">Brand</h4>
+                    </div>
+                    <p class="text-muted small-text mb-3">
+                        Best information about the company gies here but now lorem ipsum is
+                    </p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon-circle me-2"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon-circle me-2"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon-circle me-2"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon-circle me-2"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-2 mb-4">
+                    <h6 class="mb-3 fw-bold text-dark">About</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-muted text-decoration-none small-text">About Us</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Find store</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Categories</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Blogs</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-md-2 mb-4">
+                    <h6 class="mb-3 fw-bold text-dark">Partnership</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-muted text-decoration-none small-text">About Us</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Find store</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Categories</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Blogs</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-md-2 mb-4">
+                    <h6 class="mb-3 fw-bold text-dark">Information</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Help Center</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Money Refund</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Shipping</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Contact us</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-md-2 mb-4">
+                    <h6 class="mb-3 fw-bold text-dark">For users</h6>
+                    <ul class="list-unstyled mb-4">
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Login</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Register</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">Settings</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small-text">My Orders</a></li>
+                    </ul>
+
+                   <div class="get-app">
+    <h6 class="mb-3 fw-bold text-dark">Get app</h6>
+
+    <!-- App Store Button -->
+    <a href="#" class="store-btn d-flex align-items-center mb-2">
+        <img src="assets/image/book/apple-3383931_1280.webp" class="store-icon" alt="App Store Icon">
+        <div class="store-text">
+            <small>Download on the</small><br>
+            <span>App Store</span>
+        </div>
+    </a>
+
+    <!-- Google Play Button -->
+    <a href="#" class="store-btn d-flex align-items-center">
+        <img src="assets/image/book/play.jpg" class="store-icon" alt="Google Play Icon">
+        <div class="store-text">
+            <small>GET IT ON</small><br>
+            <span>Google Play</span>
+        </div>
+    </a>
+</div>
+
+                </div>
+
+            </div>
+        </div>
+
+        <div class="copyright-bar mt-5 py-3">
+            <div class="container d-flex justify-content-between align-items-center">
+                <p class="mb-0 text-muted small-text">© 2023 Ecommerce.</p>
+                <div class="dropdown">
+                    <a class="text-dark text-decoration-none dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        <img src="assets/image/Flags/US@2x.png" alt=""> English
+                    </a>
+
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Spanish</a></li>
+                        <li><a class="dropdown-item" href="#">French</a></li>
+                        <li><a class="dropdown-item" href="#">German</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+</body>
+</html>
